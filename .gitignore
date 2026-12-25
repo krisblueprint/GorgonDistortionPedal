@@ -1,0 +1,55 @@
+# Visual Studio
+.vs/
+*.user
+*.suo
+*.sln.docstates
+*.VC.db
+*.VC.opendb
+*.ipch
+*.aps
+
+# CMake / build output
+out/
+build/
+build_inline/
+cmake-build-*/
+CMakeUserPresets.json
+CMakeCache.txt
+CMakeFiles/
+cmake_install.cmake
+compile_commands.json
+_deps/
+Testing/
+
+# Compiled artefacts
+*.obj
+*.o
+*.lib
+*.a
+*.dll
+*.exe
+*.pdb
+*.ilk
+*.exp
+*.vst3
+*_artefacts/
+
+# Packaged archives
+*.zip
+*.rar
+*.7z
+
+# Logs and temporary files
+*.log
+*.tmp
+*.bak
+*~
+
+# OS files
+Thumbs.db
+desktop.ini
+.DS_Store
+
+# Editors
+.vscode/
+.idea/

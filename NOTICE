@@ -1,0 +1,22 @@
+Gorgon
+Copyright (c) 2026 krisblueprint
+
+This product was generated entirely by AI. The project's own source code is
+licensed under the MIT License (see LICENSE).
+
+This is an original design. It is not affiliated with, endorsed by, or
+sponsored by any pedal or plugin manufacturer. All product names and
+trademarks mentioned anywhere in this project belong to their respective
+owners and are used for identification only.
+
+Third-party components (not part of this repository's own code; downloaded
+during the build and keeping their own licenses):
+
+  JUCE 8 (https://juce.com)
+    Downloaded by CMake at build time. JUCE is available under the AGPLv3 or
+    a commercial license from its authors. A plugin built with JUCE is
+    subject to the JUCE license option you build and distribute it under, and
+    this MIT license applies only to this project's own source code. Review
+    the JUCE license terms before distributing a built binary.
+
+  VST is a trademark of Steinberg Media Technologies GmbH.
